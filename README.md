@@ -1,2 +1,2 @@
-# kevez-ai-trading-floor-
-Ai trading platform 
+# SonanKev Trading
+ trading platform
